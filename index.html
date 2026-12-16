@@ -76,6 +76,25 @@
 		.work h2 { font-size: clamp(2.4rem, 6vw, 4rem); }
 		.work p { color: #62585a; font-size: 1.1rem; }
 		.work a { color: #8f1d32; font-weight: 700; }
+		.project-card {
+			display: block;
+			margin: 2rem auto;
+			padding: 1.5rem;
+			border: 1px solid #e3ddd5;
+			border-radius: 6px;
+			background: #fff;
+			box-shadow: 0 12px 30px rgba(39, 26, 29, .08);
+			text-align: left;
+			text-decoration: none;
+			transition: transform .2s ease, box-shadow .2s ease;
+		}
+		.project-card:hover, .project-card:focus-visible {
+			transform: translateY(-3px);
+			box-shadow: 0 16px 36px rgba(39, 26, 29, .14);
+		}
+		.project-card h3 { margin: 0; color: #271a1d; font-size: 1.35rem; }
+		.project-card p { margin: .55rem 0 1rem; }
+		.project-card span { color: #8f1d32; font-weight: 700; }
 
 		@media (prefers-reduced-motion: reduce) {
 			:root { scroll-behavior: auto; }
@@ -97,7 +116,11 @@
 		<section class="work" id="work" aria-labelledby="work-title">
 			<div class="work-content">
 				<h2 id="work-title">My Work</h2>
-				<p>My projects will be added here.</p>
+				<a class="project-card" href="DH%20Final%20Project%20%281%29.html">
+					<h3>DH Final Project</h3>
+					<p>Explore my digital humanities final project.</p>
+					<span>Open project <span aria-hidden="true">↗</span></span>
+				</a>
 				<a href="#page-title">Back to top</a>
 			</div>
 		</section>
